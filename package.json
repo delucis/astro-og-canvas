@@ -14,7 +14,7 @@
     "@astrojs/check": "^0.9.12",
     "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.2.0",
-    "astro": "^7.4.14",
+    "astro": "^7.5.3",
     "prettier": "^3.10.2",
     "typescript": "^6.0.3"
   },
